@@ -1,4 +1,4 @@
-﻿# Storage Estimator
+﻿# Storage local 1 version
 
 ## Purpose
 Estimates total storage size (KB, MB, GB) and ideal file transfer time based on file count, average file size, and upload speed.
